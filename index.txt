@@ -8,6 +8,15 @@ Credly: https://www.credly.com/users/doanthaibao/
 PROFILE
 Senior software engineer with 15 years of experience building backend services and distributed systems. Experienced across solution design, development, production delivery, mentoring, and code review. Focused on reliable, maintainable systems.
 
+BUSINESS DOMAINS
+Online gambling and iGaming payments: deposits, withdrawals, alternative payment methods, and provider integrations.
+Digital banking and consumer payments.
+Trading and capital markets, including pre-trade checks for stocks, FX, and crypto.
+Affiliate marketing and advertising technology.
+Smart home and IoT.
+Database and data platforms, including SAP HANA.
+Video surveillance and streaming.
+
 EXPERIENCE
 
 Senior Software Developer | FDJ UNITED (formerly Kindred Group) | Stockholm, Sweden
@@ -44,10 +53,17 @@ University of Science, Vietnam National University Ho Chi Minh City | 2007 — 2
 Final project: Virtual English Teacher 12 (WCF and WPF)
 
 TECHNICAL SKILLS
-Languages and frameworks: Java, Spring Boot, Spring Cloud, JavaScript, Node.js, C++, C#, SQL
+Languages and frameworks: Java, Spring Boot, Spring Cloud, JavaScript, Node.js, Rust, C++, C#, SQL
 Architecture and messaging: Microservices, event sourcing, Kafka, Solace, RabbitMQ, REST, Protobuf, clean architecture
 Cloud, data, and delivery: AWS, Kubernetes, Docker, Cloud Foundry, Redis, Elasticsearch, Oracle, MySQL, PostgreSQL, SAP HANA, CI/CD, Git
 Testing: JUnit, Mockito, integration testing, performance testing, test-driven development
+AI-assisted development: Cursor, Claude, and Codex coding agents for building and maintaining business software, with a focus on performance and security improvements.
+
+PERSONAL PROJECTS
+Rust String Utilities — Rust library with utility functions for string manipulation.
+https://github.com/doanthaibao/rust_string_utils
+Universal Git Desktop — Personal Rust desktop project for working with Git repositories.
+https://github.com/doanthaibao/universal-git-desktop
 
 CERTIFICATIONS AND CREDENTIALS
 Agents and Workflows — OpenAI Academy (issued November 22, 2026; expires May 22, 2027)
@@ -63,5 +79,3 @@ AWS Certified Solutions Architect — Associate (2020)
 AWS Certified Developer — Associate (2020)
 Foundational C# with Microsoft (2024)
 Confluent Fundamentals Accreditation (2022)
-
-Portfolio project: Rust String Utilities — https://github.com/doanthaibao/rust_string_utils
