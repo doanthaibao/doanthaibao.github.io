@@ -756,6 +756,15 @@ main {
 
 .clients-item img:hover { filter: grayscale(0); }
 
+.credential-name {
+  display: block;
+  margin-top: 8px;
+  color: var(--light-gray);
+  font-size: var(--fs-8);
+  line-height: 1.5;
+  text-align: center;
+}
+
 
 
 

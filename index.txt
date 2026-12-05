@@ -50,12 +50,18 @@ Cloud, data, and delivery: AWS, Kubernetes, Docker, Cloud Foundry, Redis, Elasti
 Testing: JUnit, Mockito, integration testing, performance testing, test-driven development
 
 CERTIFICATIONS AND CREDENTIALS
+Agents and Workflows — OpenAI Academy (issued November 22, 2026; expires May 22, 2027)
+https://oaiacademy.credential.net/de34e440-0feb-4e3b-887d-bed4039402fb
+Applied AI Foundations — OpenAI Academy (issued November 10, 2026; expires May 10, 2027)
+https://oaiacademy.credential.net/365b93b2-e1f4-4cc5-94b8-e4c002907ba2
+AI Foundations — OpenAI Academy (issued October 21, 2026; expires April 21, 2027)
+https://oaiacademy.credential.net/045bdd16-f5ae-45ae-8b78-34d73fdbdfe4
 Oracle Certified Professional: Java SE 11 Developer (2021)
 VMware Spring Professional (2021)
 Certified Kubernetes Application Developer (2022)
 AWS Certified Solutions Architect — Associate (2020)
 AWS Certified Developer — Associate (2020)
-Confluent Fundamentals Accreditation (2022)
 Foundational C# with Microsoft (2024)
+Confluent Fundamentals Accreditation (2022)
 
 Portfolio project: Rust String Utilities — https://github.com/doanthaibao/rust_string_utils
